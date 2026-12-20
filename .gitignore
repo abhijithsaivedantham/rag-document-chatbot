@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets (never commit these)
+.env
+
+# Local vector database
+db/
+
+# Editor and OS files
+.vscode/
+.DS_Store
